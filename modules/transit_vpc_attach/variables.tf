@@ -2,6 +2,12 @@ variable "name" {
   type    = string
   default = ""
 }
+
+variable "region" {
+  type    = string
+  default = ""
+}
+
 variable "default_route_table_association" {
   type    = string
   default = "enable"
