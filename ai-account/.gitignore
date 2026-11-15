@@ -1,0 +1,12 @@
+
+*.hcl
+*.json
+*.exe
+*.tfstate
+.terraform/*
+providers.tf
+providers.tf
+terraform.tfstate.backup
+.terraform.tfstate.lock.info
+terraform.tfstate.backup
+.terraform.tfstate.lock.info
