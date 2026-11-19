@@ -12,7 +12,7 @@ module "prod_vpc_east_2_deploy" {
   cidr_block         = "172.25.0.0/20"                      #VPC CIDR
   availability_zones = ["us-east-2a", "us-east-2b"]         #VPC AZ Zone
   public_subnets     = ["172.25.0.0/25", "172.25.0.128/25"] #Public Subnets with IGW routes auto-added - **1 Public Subnet Must Exist pending feature fix**
-  private_subnets    = ["172.25.1.0/25", "172.25.1.128/25", "172.25.2.0/25"] #Private Subnets
+  private_subnets    = ["172.25.1.0/25", "172.25.1.128/25"] #Private Subnets
   nat_gateway_mode   = "regional"                               # Change to "regional", "single", or "per_az" for egress                                #Set to either true or false - Creates a NAT Gateway for Private Subnets Outbound Internet Connectivity
   # Legacy NAT flags remain supported if nat_gateway_mode is omitted.                                #Set to either true or false - Creates Either one NAT gateway or enables HA per AZ provided NAT Gateways in the Private Subnets
 }
