@@ -5,6 +5,15 @@
 ### export AWS_REGION=us-east-1
 ### aws sts get-caller-identity
 
+### Clean Up Environment Settings:
+###
+# rm -rf ~/.aws
+
+#unset AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY AWS_SESSION_TOKEN
+#unset AWS_PROFILE AWS_DEFAULT_PROFILE AWS_REGION AWS_DEFAULT_REGION
+####
+
+
 module "ai_dev_vpc_east_1_deploy" {
   source             = "../modules/vpc"
   region             = "us-east-1"
